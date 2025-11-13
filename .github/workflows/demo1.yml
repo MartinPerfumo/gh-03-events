@@ -3,6 +3,12 @@ on:
   pull_request:
     types: [opened, synchronize, reopened] # Dispara el workflow en eventos de pull request específicos
   workflow_dispatch: # Permite disparar el workflow manualmente desde la interfaz de GitHub
+  push:
+    branches:
+      - main  # Dispara el workflow en push a la rama main
+     #- 'dev-*' # Dispara el workflow en push a ramas que empiecen por 'dev-'
+    paths-ignore:
+      - '.github/workflows/**'  # Dispara el workflow en push que no afecten a archivos de workflows
 jobs:
   deploy:
     runs-on: ubuntu-latest
