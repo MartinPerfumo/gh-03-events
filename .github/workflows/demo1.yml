@@ -8,7 +8,7 @@ on:
       - main  # Dispara el workflow en push a la rama main
      #- 'dev-*' # Dispara el workflow en push a ramas que empiecen por 'dev-'
     paths-ignore:
-      - '.github/workflows/**'  # Dispara el workflow en push que no afecten a archivos de workflows
+      - '.github/workflows/**'  # Disspara el workflow en push que no afecten a archivos de workflows
 jobs:
   deploy:
     runs-on: ubuntu-latest
