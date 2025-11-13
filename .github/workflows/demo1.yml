@@ -1,5 +1,8 @@
 name: Events Demo 1
-on: ...
+on: 
+  pull_request:
+    types: [opened, synchronize, reopened] # Dispara el workflow en eventos de pull request específicos
+  workflow_dispatch: # Permite disparar el workflow manualmente desde la interfaz de GitHub
 jobs:
   deploy:
     runs-on: ubuntu-latest
